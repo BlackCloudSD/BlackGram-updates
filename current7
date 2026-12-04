@@ -1,0 +1,8 @@
+{
+ "win64": {
+  "stable": {
+   "released": "7005000",
+   "link": "/td-update-win-x64-{version}"
+  }
+ }
+}
