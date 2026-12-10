@@ -1,7 +1,7 @@
 {
  "win64": {
   "stable": {
-   "released": "7005007",
+   "released": "7005008",
    "link": "/td-update-win-x64-{version}.zip"
   }
  }
